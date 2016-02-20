@@ -1,15 +1,15 @@
 [[User Guide|user-guide]]
 * [[Installation|user/installation]]
 * [[Configuration|user/configuration]]
+** [[Astronomer Analytics|user/analytics]]
 * [[Administrative User|user/admin]]
-
-* [[Astronomer Analytics|user/analytics]]
 * [[Bootstrap Elements|user/bootstrap-elements]]
 * [[Bootstrap Themes|user/bootstrap-themes]]
 * [[Custom CSS|user/css]]
 * [[HTML Elements|user/html-elements]]
 * [[Images & Other Media|user/media]]
 * [[Logs|user/logs]]
+* [[Settings|user/settings]]
 * [[#WonderBar|user/wonderbar]]
 
 [[Developer Guide|developer-guide]]
