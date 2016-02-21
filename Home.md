@@ -16,6 +16,7 @@
 
 [[Developer Guide|developer-guide]]
 
+* [[Accessing & Changing Configuration Values|developer/confg]]
 * [[API|developer/api]]
 * [[Advanced Theming|developer/themes]]
 * [[Custom Events|developer/events]]
