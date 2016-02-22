@@ -1,3 +1,5 @@
+
+***
 # Configuration Load Order
 
 Currently, the configuration system is not quite complete.  However, it does work quite well using 2 & 3 from below!  
@@ -140,36 +142,45 @@ The scroll indicator will never be shown if there is only one section.
 ## Numerics
 Pretty much all dynamic numerical values live here and are mostly used to limit various features.
 
-* **
-* **
-* **
-* **
-* **
-* **
+* **maxContactRequestsPerIp** allows multiple contact requests from the same IP address as long as the user enters a unique email address or Twitter handle, which will prevent people in the same location (ie; cafe, conference, etc) from being blocked unnecessarily but also deter spammers
+* **menuItemMaxCount** limits the number of rows fetched from the database, regardless of how many there are (ie; don't let the content editor break your design! :D)
+* **menuItemMaxLength** affects the editor's title input field (and the insertRow method) max length
+* **navTitle** setting this lower than above will trim navigation titles regardless of how long they actually are, setting it to 0 will disable the feature
+* **publishLimit** default publish limit for any query that is not dynamically assigned, or functions as the default when not passing a dynamic limit
 
 ## Prefix
 
+This is the prefix used to name the mongo collection (not the Meteor collections, those are static).  Defaults to 'opw', so your collection names will be like 'opw-rows', 'opw-log', etc
+
 ## Rollbar
+
+Rollbar has not yet been implemented, it should appear alongside native GA support in version PR.2
 
 ## Title
 
+This is the only string that OPW will use to define your site title throughout the system, aside from in the meta tags (hopefully I can consolidate all that junk when I get it using the DB config)
+
 ## Social
 
-* **
-* **
+Currently configures a couple of links in the site footer.  Next version will see some additions here, such as: Facebook, Google, etc.  You can disable each link separately by setting the string to ''.
+
+* **enable** determines whether or not to output the links, regardless if they are set or not
+* **github** should be a link to your GitHub profile or project page
+* **twitter** should link to the relevant Twitter profile
 
 ## Strings
-
-* **
-* **
-* **
+Many of the user-facing strings are configurable here.  The goal is to eventually have *all* strings here and utilize this area for multi-lingual support.  There are a bunch, they are named pretty explicitly, so I'll let you figure those out for now.
 
 ## Toggles
 
-* **
-* **
-* **
+Simple set of true/false settings that are not really dependent on other sections.
+
+* **logSectionViews** determines whether or not to increment section views when a user scrolls to it (activated via Bootstrap scroll spy) and if your site is getting hammered you may want to disable it
+* **notifyAdminOnLoginSuccess** will put login successes in the Admin Notification Log and probably send an email as well
+* **notifyAdminOnLoginSuccess** will put login failures in the Admin Notification Log and probably send an 
 
 ## WonderBar
 
-* **
+This will probably acquire some more options eventually.
+
+* **helpTitle** sets the title of the #OnePageWonder help modal
