@@ -1,5 +1,5 @@
 [[Basics|basics]]
-* [[Installation|installation]]
+* [[Installation & Deployment|installation]]
 * [[Configuration & Settings|configuration]]
 * [[Administrative User|admin]]
 * [[Managing Content|content]]
