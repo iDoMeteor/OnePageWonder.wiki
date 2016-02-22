@@ -8,6 +8,7 @@
 * [[Astronomer & Analytics|user/analytics]]
 * [[Bootstrap Elements|user/bootstrap-elements]]
 * [[Bootstrap Themes|user/bootstrap-themes]]
+* [[Contact System|user/contact-system]]
 * [[Custom CSS|user/css]]
 * [[HTML Elements|user/html-elements]]
 * [[Images & Other Media|user/media]]
