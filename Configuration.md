@@ -1,5 +1,9 @@
+# SrslY!?
 
-***
+Do you have to grok all this & config for half an hour before you use OPW??  **NO!**
+
+But, if you are going to deploy it and use it for a real site.. then you definitely **should** at least change the meta tags, title & images!
+
 # Configuration Load Order
 
 Currently, the configuration system is not quite complete.  However, it does work quite well using 2 & 3 from below!  
