@@ -3,6 +3,7 @@
 * [[Configuration & Settings|configuration]]
 * [[Administrative User|admin]]
 * [[Managing Content|content]]
+* [[Security|security]]
 
 [[User Guide|user-guide]]
 * [[Astronomer & Analytics|user/analytics]]
@@ -22,4 +23,5 @@
 * [[Advanced Theming|developer/themes]]
 * [[Custom Events|developer/events]]
 * [[Extending|developer/extending]]
+* [[Linting & Code Style|developer/linting]]
 * [[Packages|developer/packages]]
