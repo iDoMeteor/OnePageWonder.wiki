@@ -113,8 +113,39 @@ These tags will be injected into your HTML before all the Meteor garbly gook, ni
 
 ## Navigation
 
+The navigational system in #OnePageWonder is pretty simple, from the user point of view.  However, from my point of view.. it is quite complex!  One important think to know is that **for now**, only **horizontal navigation** style is supported.  Next version will also have vertical (and maybe #MeteorPress style), and two versions from now will incorporate #MeteorPress style and a super awesome surprise style!
+
+Also, the dynamic theme & navigation features are not currently implemented, since there is only one navigation style and you must manually change themes. :O
+
+### General
+
+* **allowDynamicTheme** when incorporated, and set to true, this will allow anonymous users to click a button to rotate through themes that you have enabled
+* **allowDynamicNavigation** when incorporated, and set to true, this will allow anonymous users to click a button to rotate through the various navigation styles (here I am flossin' again)
+* **collapse** will slightly collapse the height of the navigation header when the user scrolls away from the top of the page
+* **collapseOffset** determines how many pixels away from the top the user must scroll to trigger the collapse
+* **contextClass** has two valid options, 'default' or 'inverted', which are standard Bootstrap options that affect the contextual BG & FG colors in the header & footer
+* **fixed** when set to true, the header will always stay on-screen, setting it to false will allow it to scroll with the content
+* **fluid** determines whether the head navigation section will have the 'container' or 'container-fluid' class applied
+
+### Scroll Indicator
+The scroll indicator will never be shown if there is only one section.
+
+* **fixedScrollIndicator** determines whether to place the scroll indicator in the footer (fixed) or at the end of each section
+* **scrollStyle** is not yet integrated, the next version will have additional options which will allow the scroll indicator function in one of three modes; scroll-to-next & back-to-top, next/previous, and top/previous/next/bottom
+* **showScrollIndicator** will never show the scroll indicator if set to false
+
+### Style
+* **style** will be integrated in the next version and is the toggle for horizontal/vertical/etc
 
 ## Numerics
+Pretty much all dynamic numerical values live here and are mostly used to limit various features.
+
+* **
+* **
+* **
+* **
+* **
+* **
 
 ## Prefix
 
@@ -124,9 +155,21 @@ These tags will be injected into your HTML before all the Meteor garbly gook, ni
 
 ## Social
 
+* **
+* **
+
 ## Strings
+
+* **
+* **
+* **
 
 ## Toggles
 
+* **
+* **
+* **
+
 ## WonderBar
 
+* **
