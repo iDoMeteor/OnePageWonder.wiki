@@ -1,11 +1,11 @@
 [[Basics|basics]]
 * [[Installation|installation]]
-* [[Configuration|configuration]]
+* [[Configuration & Settings|configuration]]
 * [[Administrative User|admin]]
 * [[Managing Content|content]]
 
 [[User Guide|user-guide]]
-* [[Astronomer Analytics|user/analytics]]
+* [[Astronomer & Analytics|user/analytics]]
 * [[Bootstrap Elements|user/bootstrap-elements]]
 * [[Bootstrap Themes|user/bootstrap-themes]]
 * [[Custom CSS|user/css]]
