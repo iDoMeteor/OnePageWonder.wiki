@@ -14,9 +14,10 @@
 * [[HTML Elements|user/html-elements]]
 * [[Images & Other Media|user/media]]
 * [[Logs|user/logs]]
+* [[Scroll Indicator|user/scroll-indicator]]
 * [[#WonderBar|user/wonderbar]]
 
-[[Developer Guide|developer-guide]]
+Developer Guide
 
 * [[Accessing & Changing Configuration Values|developer/confg]]
 * [[API|developer/api]]
@@ -25,3 +26,7 @@
 * [[Extending|developer/extending]]
 * [[Linting & Code Style|developer/linting]]
 * [[Packages|developer/packages]]
+* [Trello Board](https://trello.com/b/nIod234T/opw-development)
+
+[[Feature Requests|feature-requests]]
+[[Known Issues|known-issues]]
