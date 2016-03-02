@@ -9,16 +9,16 @@ But, if you are going to deploy it and use it for a real site.. then you definit
 Currently, the configuration system is not quite complete.  However, it does work quite well using 2 & 3 from below!  
 
 1. **Persistent & Preferred**: Read from database (this is not currently implemented)
-2. **Run-Time Settings**: Meteor settings
-3. **Static Defaults**: opw/lib/config.js
+2. **Run-Time Settings**: Meteor settings, JSON file
+3. **Static Defaults**: idometeor:opw-core/lib/defaults.js
 
-Values will be loaded from the first place it finds one.  Only values defined in the config.js file are valid, all others will be ignored.
+Values will be loaded from the first place it finds one.  Only values defined in the defaults.js file are valid, all others will be ignored.
 
-Next release will feature the real-time configuration editor.
+The real-time configuration editor is coming ASAP.
 
 # Secure by Default
 
- #OnePageWonder uses strict access control origins and browser policies.  Read the [basic security](/security) section for details.
+ #OnePageWonder uses strict access control origins and, if using the scaffold install, browser policies.  Read the [basic security](/security) section for details.
 
 # Debug by Default
 
@@ -34,17 +34,13 @@ Copy settings-default.json to settings-yoursitename.json and carefully edit the 
 
 If you edit the settings file, I highly suggest that you lint it afterwards with **jsonlint**.
 
-# Changing Defaults
-
-I do not recommend changing the config.js file.  Instead, you should edit the settings file as recommended above.
-
 # Values and Their Effects
 
 There are a ton!  Several are not yet implemented, the best way to know what's up is to read the actual config.js comments.  However, I will also detail them below by section.
 
 ## CORS Access Control Origin
 
-This sets the list of sites allowed to do trixy XSS stuff (ie; letting Meteor talk to itself).  If you deploy this anywhere but localhost or an x.meteor.com address, you will need to add it into this comma separated list.
+This sets the list of sites allowed to do trixy XSS stuff (ie; letting Meteor talk to itself).  If you deploy this anywhere but localhost or an x.meteor.com address, you will need to add it (and possibly externally loaded resources, say from CDNs & such) into this comma separated list.
 
 ## Bootstrap
 
@@ -69,6 +65,7 @@ This controls the fairly sophisticated #OnePageWonder logging system.
 
 The footer section of #OnePageWonder is quite configurable, as you will see below.
 
+* **contextClass** determines the Bootstrap contextual background class, should be one of: primary, info, danger, warning, success
 * **fixed** determines whether or not the footer remains on screen while a user scrolls the content area, or only appears when a user has scrolled to the end of the page
 * **show** determines whether or not the footer is shown at all (note: if you have more than one section and the footer is not showing and the scroll indicator is set to display in the footer, you may as well disable the scroll indicator)
 * **fluid** adds the 'container-fluid' class to the footer section tag when set to true, otherwise it will just get the standard 'container' class
