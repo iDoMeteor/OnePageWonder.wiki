@@ -14,7 +14,7 @@
 * [[Images & Other Media|media]]
 * [[Logs|logs]]
 * [[Scroll Indicator|scroll-indicator]]
-* [[#WonderBar|wonderbar]]
+* [[#WonderBar|#WonderBar]]
 
 Developer Guide
 
