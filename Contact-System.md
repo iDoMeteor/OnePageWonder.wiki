@@ -48,4 +48,4 @@ Clicking any part of a request will mark that request as read and remove it from
 
 # Configuration
 
-For now, check out the contact section of the [[config|config]] section.
+For now, check out the contact section of the [[configuration|Configuration]] section.
