@@ -8,7 +8,7 @@ When activated, the scroll indicator will perform an animated page scroll to the
 
 You can configure the scroll indicator to appear in the footer, or within the actual sections themselves.  This would be especially handy if, for instance, your design does not feature a footer. :)
 
-You can also easily change the appearance of the scroll indicator by over-riding the CSS or altering the [[configuration settings|Configuration]].
+You can also easily change the appearance of the scroll indicator by over-riding the CSS or altering the [[configuration settings|Configuration#scroll-indicator]].
 
 # How It Works
 
