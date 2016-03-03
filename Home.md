@@ -13,8 +13,8 @@
 * [[HTML Elements|html]]
 * [[Images & Other Media|media]]
 * [[Logs|logs]]
-* [[Scroll Indicator|user/scroll-indicator]]
-* [[#WonderBar|user/wonderbar]]
+* [[Scroll Indicator|scroll-indicator]]
+* [[#WonderBar|wonderbar]]
 
 Developer Guide
 
