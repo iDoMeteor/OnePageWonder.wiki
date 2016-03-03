@@ -1,11 +1,19 @@
-Scaffold Install
+# It's Meteor!
+
+You should already have [Meteor](http://meteor.com) installed of course!  It's easy peasy and does not require any special admin privledges or make any serious changes to your computer like most programs.
+
+To install on linux, simply ``curl https://install.meteor.com/ | sh```.
+
+# Scaffold Install
 
     $ git clone git@github.com:iDoMeteor/OnePageWonder.git
     $ cd OnePageWonder
     $ cp settings-default.json settings.json
     $ meteor --settings settings.json
 
-Meteor Package Install
+This saves you from having to ```meteor create``` and remove some files.  It also sets up some nice .dotfiles and a structure which you might use to quickly customize some CSS, add event handlers, etc.
+
+# Meteor Package Install
 
     $ meteor create OnePageWonder
     $ cd OnePageWonder
