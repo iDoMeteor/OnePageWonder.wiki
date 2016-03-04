@@ -1,11 +1,11 @@
-[[Basics|basics]]
+Basics
 * [[Installation & Deployment|installation]]
 * [[Configuration & Settings|configuration]]
 * [[Administrative User|admin]]
 * [[Managing Content|content]]
 * [[Security|security]]
 
-[[User Guide|user-guide]]
+User Guide
 * [[Astronomer & Analytics|analytics]]
 * [[Bootstrap Elements & Themes|bootstrap]]
 * [[Contact System|Contact-System]]
