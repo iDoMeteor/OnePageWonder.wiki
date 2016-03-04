@@ -14,4 +14,4 @@ If you are not used to working with Bootstrap, there are many wonderful tutorial
 
 # Using #WonderBar Elements
 
-The #WonderBar can insert pretty much every standard Bootstrap element there is.  I will document them fully in the [[#WonderBar|#WonderBar]] page as soon as I run through and test them all again.
+The #WonderBar can insert pretty much every standard Bootstrap element there is.  I will document them fully in the [[#WonderBar|#WonderBar#bootstrap-elements]] page as soon as I run through and test them all again.
