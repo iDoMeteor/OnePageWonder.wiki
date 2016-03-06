@@ -144,37 +144,37 @@ WHile converting to a package based system, I ditched a manually installed Boots
 idometeor:opw-core@0.0.1
 </dt>
 <dd>
-xxx
+Provides core library functions, collections, publications, methods & system defaults.
 </dd>
 <dt>
 idometeor:opw-head-injector@0.0.1
 </dt>
 <dd>
-xxx
+Reads the meta data configuration object and injects it into the HTML ahead of the Meteor scripts, providing a nicely formatted and informative presentation for any human looking at the page source.
 </dd>
 <dt>
 idometeor:opw-front-end@0.0.1
 </dt>
 <dd>
-xxx
+Provides core OPW templates, events and CSS.
 </dd>
 <dt>
 idometeor:opw-navigation@0.0.1
 </dt>
 <dd>
-xxx
+Contains navigation related features which generate the header navigation.
 </dd>
 <dt>
 idometeor:opw-scroll-indicator@0.0.1
 </dt>
 <dd>
-xxx
+Provides the intelligent scroll indicator.
 </dd>
 <dt>
 idometeor:opw-admin@0.0.1
 </dt>
 <dd>
-xxx
+Provides the extensible #OnePageWonder administrative panel.  Currently contains all administrative features but I am about to factor them out into their own packages.
 </dd>
 </dl>
 
@@ -184,18 +184,18 @@ xxx
 idometeor:contact-system@0.0.1
 </dt>
 <dd>
-xxx
+The #OnePageWonder dual-mode contact system.  It is currently intrinsically linked to #onePageWonder, but will soon be a stand-alone and non-required package provided in the scaffold.
 </dd>
 <dt>
 idometeor:ddp-connection-log@0.0.1
 </dt>
 <dd>
-xxx
+Not technically required, but it provides user IP addresses, which is used extensively in logging.
 </dd>
 <dt>
 idometeor:wonderbar@0.0.1
 </dt>
 <dd>
-xxx
+Provides the [[#WonderBar|#WonderBar]] toolbar button set for use when editing content areas.  Not required, may move to scaffold.
 </dd>
 </dl>
