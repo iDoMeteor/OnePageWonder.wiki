@@ -3,6 +3,7 @@ Basics
 * [[Configuration & Settings|configuration]]
 * [[Administrative User|admin]]
 * [[Managing Content|content]]
+* [[Using the Scaffold|scaffold]]
 * [[Security|security]]
 
 User Guide
