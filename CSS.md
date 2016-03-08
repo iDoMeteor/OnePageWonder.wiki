@@ -1,6 +1,7 @@
 # Easy
+Adding custom styles to #OnePageWonder is super easy!  Just drop your CSS files anywhere in client/ and they will automatically over-ride any pre-existing styles.  That means you can simply drop in Bootstrap themes compiled to CSS and your whole Bootstrap system will change nearly instantly!
 
-Simply put your custom CSS files in any client/ directory or sub-directory and it should over-ride any pre-existing styles or add to them.
+You can also use Less or Sass, or anything else you like by adding your favorite Meteor packages.
 
 # Existing Styles
 
